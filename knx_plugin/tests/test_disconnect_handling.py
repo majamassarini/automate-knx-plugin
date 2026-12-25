@@ -1,8 +1,5 @@
-# SPDX-License-Identifier: GPL-3.0-only
-#
-# automate home devices
-#
-# Copyright (C) 2021  Maja Massarini
+# SPDX-FileCopyrightText: 2026 Maja Massarini
+# SPDX-License-Identifier: AGPL-3.0-only
 
 import unittest
 import unittest.mock

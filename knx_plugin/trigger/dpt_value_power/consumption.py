@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2021 Maja Massarini
+# SPDX-License-Identifier: AGPL-3.0-only
+
 import home
 from knx_plugin.trigger import mean, GreaterThan, LesserThan
 

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2021 Maja Massarini
+# SPDX-License-Identifier: AGPL-3.0-only
+
 import asyncio
 import knx_stack
 from knx_plugin.gateway import Gateway as Parent
